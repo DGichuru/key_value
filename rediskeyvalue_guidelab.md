@@ -46,7 +46,7 @@ This lab introduces the **Key-Value Store** NoSQL data model using **Redis**, an
   docker ps
   ```
 
-- You should see the Redis container listed with the status "Up". 
+- You should see the Redis container listed with the status "Up".
 
 ![Alt text](screenshots/docker_running.png "Redis Running in Docker")
 

@@ -47,7 +47,7 @@ This lab introduces the **Key-Value Store** NoSQL data model using **Redis**, an
   ```bash
   ping
   ```
-  ![Alt text](screenshots/pong.png "Redis Pong Response")
+![Alt text](screenshots/pong.png "Redis Pong Response")
 
 ## 2. Basic CRUD Operations
 
@@ -64,7 +64,7 @@ This lab introduces the **Key-Value Store** NoSQL data model using **Redis**, an
   ```bash
   get product:1
   ```
-  ![Alt text](screenshots/read_value "Read Product Value")
+![Alt text](screenshots/read_value "Read Product Value")
 - Update the stock of the first product :
   ```bash   
     set product:1 '{"name": "Laptop", "price": 999.99, "stock": 45}'
@@ -81,7 +81,7 @@ This lab introduces the **Key-Value Store** NoSQL data model using **Redis**, an
   ```bash
     get product:2
     ```
-    ![Alt text](screenshots/crud_operations "CRUD Operations in Redis")
+![Alt text](screenshots/crud_operations "CRUD Operations in Redis")
 
 ## 3. Applying Redis for Caching
 - In a real-world scenario, you can use Redis to cache frequently accessed data, such as product information in an e-commerce application. This reduces database load and speeds up data retrieval.
